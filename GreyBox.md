@@ -1,0 +1,10 @@
+This is the prototype of my map so far. 
+
+This is an overview of the map
+![image](https://user-images.githubusercontent.com/90341230/222010760-1549af6e-f2be-402e-a905-5903e900dd02.png)
+
+This is a top down view of the map
+![image](https://user-images.githubusercontent.com/90341230/222010904-dc4a06a2-6b57-4c33-b8d4-99198c6d2dc9.png)
+
+Area showing part of the map (hallways & verticality)
+![image](https://user-images.githubusercontent.com/90341230/222011015-191529b6-b349-4b8f-af99-56fdabfbdcaa.png)
