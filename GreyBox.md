@@ -8,3 +8,7 @@ This is a top down view of the map
 
 Area showing part of the map (hallways & verticality)
 ![image](https://user-images.githubusercontent.com/90341230/222011015-191529b6-b349-4b8f-af99-56fdabfbdcaa.png)
+
+I tried to use ramps and hallways to switch up the flow of the map and include some verticality.
+![image](https://user-images.githubusercontent.com/90341230/222011200-5d9b4ef9-120f-40d8-88ad-8226d293b38a.png)
+
