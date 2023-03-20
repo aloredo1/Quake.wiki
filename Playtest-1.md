@@ -10,7 +10,7 @@ While most of the play testers had a good amount of experience with shooters, it
 Overall the first version of my map had a positive impression! Most of the play testers enjoyed playing the map. 
 ![4](https://user-images.githubusercontent.com/90341230/226474615-e34e45f6-11e2-4f9f-b319-d88d911eb50e.png)
 
-Bases on the results these were some of the things that the play testers enjoyed the most about the map. 
+Based on the results these were some of the things that the play testers enjoyed the most about the map. 
 ![1](https://user-images.githubusercontent.com/90341230/226474557-703c5145-cacb-4d63-ba07-1a98c8a484bd.png)
 ![2](https://user-images.githubusercontent.com/90341230/226474597-5fbcbe46-2812-487f-981a-ba8827fcdaab.png)
 ![3](https://user-images.githubusercontent.com/90341230/226474607-954a4531-db0d-456c-97d6-0b4d55cec920.png)
