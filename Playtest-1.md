@@ -1,4 +1,5 @@
-These are the results and feedback from the first playtest of my Quake Map
+Play test sessions consisted of playing our rough drafts of our Quake maps and then filling out a survey afterwards. 
+These are the results and feedback from the first playtest of my Quake map
 
 One of the questions I asked the play testers was what their experience was with shooters. This question helped me understand how familiar they are with shooters and their knowledge on map design.
 
@@ -16,11 +17,11 @@ Bases on the results these were some of the things that the play testers enjoyed
 ![5](https://user-images.githubusercontent.com/90341230/226474631-d3f13c27-57ff-4826-b68d-77f08d22c3b6.png)
 
 Some of the criticism I received included "There should be tight corridors, having such an open map does not fit Quake's style of gameplay " and "spawns are too open"
-These criticisms coincided with 
-![image](https://user-images.githubusercontent.com/90341230/226476679-42332f60-f652-461e-8420-e7b1df82b0ba.png)
 
+These criticisms coincided with the data from other questions that I asked in the survey. 
+![image](https://user-images.githubusercontent.com/90341230/226476679-42332f60-f652-461e-8420-e7b1df82b0ba.png)
 ![image](https://user-images.githubusercontent.com/90341230/226477242-bd656404-2b5a-45df-9906-c6d0e5cbb14e.png)
 
 
 
-I think the big takeaway from this playtest is ....
+The main takeaways from this play test session is too fill up open spaces and to place spawns in safe and more enclosed places. During the play test, players had a easy time finding one another but they also were spawning in open and unsafe locations. I myself also noticed how much open space there was in the map. 
