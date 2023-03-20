@@ -1,0 +1,1 @@
+This page shows the lighting I used in my Quake Map
