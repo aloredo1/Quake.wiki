@@ -8,7 +8,7 @@ While most of the play testers had a good amount of experience with shooters, it
 
 ![image](https://user-images.githubusercontent.com/90341230/226471318-394e5ef2-383d-47c9-84fe-4fe748791616.png)
 
-![image](https://user-images.githubusercontent.com/90341230/226471404-cbfbf20f-0fb1-40a3-b30c-973f7bb1d198.png)
+![image](https://user-images.githubusercontent.com/90341230/226472366-f322a76e-0de3-4f08-a3d5-4f898948eb89.png)
 
 
 
