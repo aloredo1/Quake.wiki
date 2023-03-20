@@ -6,7 +6,8 @@ One of the questions I asked the play testers was what their experience was with
 
 While most of the play testers had a good amount of experience with shooters, it allowed for better critiquing of my map since they had some familiarity with multiplayer map design. 
 
-![image](https://user-images.githubusercontent.com/90341230/226471318-394e5ef2-383d-47c9-84fe-4fe748791616.png) ![image](https://user-images.githubusercontent.com/90341230/226472366-f322a76e-0de3-4f08-a3d5-4f898948eb89.png)
+![image](https://user-images.githubusercontent.com/90341230/226471318-394e5ef2-383d-47c9-84fe-4fe748791616.png) |width=100 height=100
+![image](https://user-images.githubusercontent.com/90341230/226472366-f322a76e-0de3-4f08-a3d5-4f898948eb89.png)
 
 
 
