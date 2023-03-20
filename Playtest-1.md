@@ -15,13 +15,12 @@ Bases on the results these were some of the things that the play testers enjoyed
 ![3](https://user-images.githubusercontent.com/90341230/226474607-954a4531-db0d-456c-97d6-0b4d55cec920.png)
 ![5](https://user-images.githubusercontent.com/90341230/226474631-d3f13c27-57ff-4826-b68d-77f08d22c3b6.png)
 
-Some of the feedback I recieved 
-"There should be tight corridors, having such an open map does not fit Quake's style of gameplay "
-"spawns are too open"
-
+Some of the criticism I received included "There should be tight corridors, having such an open map does not fit Quake's style of gameplay " and "spawns are too open"
+These criticisms coincided with 
 ![image](https://user-images.githubusercontent.com/90341230/226476679-42332f60-f652-461e-8420-e7b1df82b0ba.png)
 
+![image](https://user-images.githubusercontent.com/90341230/226477242-bd656404-2b5a-45df-9906-c6d0e5cbb14e.png)
 
 
 
-
+I think the big takeaway from this playtest is ....
