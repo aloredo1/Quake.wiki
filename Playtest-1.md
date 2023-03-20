@@ -10,6 +10,12 @@ While most of the play testers had a good amount of experience with shooters, it
 
 ![image](https://user-images.githubusercontent.com/90341230/226472366-f322a76e-0de3-4f08-a3d5-4f898948eb89.png)
 
+![image](https://user-images.githubusercontent.com/90341230/226472698-2f7746de-7f98-4d53-b047-c8802cd91c8d.png)
+
+![image](https://user-images.githubusercontent.com/90341230/226472727-b8a89397-df3e-4395-8fb2-7ca80776814d.png)
+
+
+
 
 
 
