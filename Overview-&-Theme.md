@@ -10,8 +10,9 @@ https://www.quaddicted.com/files/wads/textures_cr8_set.zip_cr8_set.wad.jpg (Link
 ![image](https://user-images.githubusercontent.com/90341230/226465465-cac9d4a3-580e-4261-8d02-bc7852e8ca1e.png)
 
 
-For the upper level of my map I plan to use this wad. The colorful textures in this one fit the tone of a mall. 
-
+For the upper level of my map I plan to use this wad. The vibrant colors in this wad convey a fun tone which closes aligns with that of a mall. In a sense the two levels of my map will have contradicting themes which will make the map more visually interesting. 
 https://www.quaddicted.com/files/wads/tp-indust.wad.jpg (link to wad!)
 
 ![image](https://user-images.githubusercontent.com/90341230/226466228-aef45901-c736-4967-bb30-c68e6196894b.png)
+
+In a sense the two levels of my map will have contradicting themes which will make the map more visually interesting!
