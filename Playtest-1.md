@@ -6,10 +6,13 @@ One of the questions I asked the play testers was what their experience was with
 
 While most of the play testers had a good amount of experience with shooters, it allowed for better critiquing of my map since they had some familiarity with multiplayer map design. 
 
+Overall the first version of my map had a positive impression!
+![4](https://user-images.githubusercontent.com/90341230/226474615-e34e45f6-11e2-4f9f-b319-d88d911eb50e.png)
+
+These were some of the things that testers enjoyed the most about the map. 
 ![1](https://user-images.githubusercontent.com/90341230/226474557-703c5145-cacb-4d63-ba07-1a98c8a484bd.png)
 ![2](https://user-images.githubusercontent.com/90341230/226474597-5fbcbe46-2812-487f-981a-ba8827fcdaab.png)
 ![3](https://user-images.githubusercontent.com/90341230/226474607-954a4531-db0d-456c-97d6-0b4d55cec920.png)
-![4](https://user-images.githubusercontent.com/90341230/226474615-e34e45f6-11e2-4f9f-b319-d88d911eb50e.png)
 ![5](https://user-images.githubusercontent.com/90341230/226474631-d3f13c27-57ff-4826-b68d-77f08d22c3b6.png)
 
 
