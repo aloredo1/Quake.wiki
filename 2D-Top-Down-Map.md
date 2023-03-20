@@ -1,7 +1,7 @@
  The first step in my design process was making a rough 2D layout of what the map could be. I took inspiration from a shopping mall as I thought the layout of a mall could be an interesting idea for a fps multiplayer map. 
 
 
-The top layer of the map is designed around an actual mall. The enclosed shapes act as stores with the middle paths being walkways for people. 
+The top layer of the map is designed around the layout of a mall. The enclosed shapes act as stores and the middle paths are walkways for people. 
 
 TOP LAYER
 ![image](https://user-images.githubusercontent.com/90341230/222009938-c3623791-6aa6-4e06-ac60-225eb29774d8.png)
