@@ -12,3 +12,9 @@ Cover height
 4 units is too high (player can neither shoot over or jump and shoot over)
 
 ![image](https://user-images.githubusercontent.com/90341230/226622585-4e2715bd-a401-4daf-96ab-50cf87478a2e.png)
+
+Minimum path width 
+3 units
+This width can interrupt flow and slow down the player since it is tight but the player can fit through it.
+4 unit width
+Feels much better and is recommended to use with 
