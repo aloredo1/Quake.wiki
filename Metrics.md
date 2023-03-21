@@ -2,7 +2,8 @@ These are the metrics I used for the mapping of my Quake Map
 
 Hardest jump width (gap) 
 9 units
-![image](https://user-images.githubusercontent.com/90341230/226621397-2c79beab-158c-4c2f-925e-b34f8e200aae.png)
+![image](https://user-images.githubusercontent.com/90341230/226626592-b3efcd15-9dbd-43c6-bea1-03b0a1a32717.png)
+anymore than 9 and the it will make the game feel platformer esc.
 Easiest jump width (gap) 
 3 units 
 This is the minimum amount of units that the player will fall through. If a gap were 2 units wide player can still walk/run across it. 
