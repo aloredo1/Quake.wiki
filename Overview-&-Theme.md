@@ -16,3 +16,9 @@ https://www.quaddicted.com/files/wads/tp-indust.wad.jpg (link to wad!)
 ![image](https://user-images.githubusercontent.com/90341230/226466228-aef45901-c736-4967-bb30-c68e6196894b.png)
 
 In a sense the two levels of my map will have contradicting themes which will make the map more visually interesting!
+
+
+For my final map textures I decided to use this mesoamerican ruin themed wad....
+
+![image](https://user-images.githubusercontent.com/90341230/226616035-fa680923-f9a0-463e-9d1b-1fd005fcebcc.png)
+
