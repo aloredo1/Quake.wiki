@@ -3,7 +3,9 @@ These are the metrics I used for the mapping of my Quake Map
 Hardest jump (gap) 
 9 units
 ![image](https://user-images.githubusercontent.com/90341230/226621397-2c79beab-158c-4c2f-925e-b34f8e200aae.png)
-
+Easiest jump (gap) 
+3 units 
+This is the minimum amount of units that the player will fall through. If a gap were 2 units wide player can still walk/run across it. 
 Cover height
 3 units (able to jump and shoot)
 2 units high (half of player is exposed but is able to shoot over no problem)
