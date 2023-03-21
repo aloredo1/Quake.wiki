@@ -18,3 +18,4 @@ Minimum path width
 This width can interrupt flow and slow down the player since it is tight but the player can fit through it.
 4 unit width
 Feels much better and is recommended to use with 
+![image](https://user-images.githubusercontent.com/90341230/226624586-fbb39b13-1940-4100-8b70-a42e5a3e32b2.png)
