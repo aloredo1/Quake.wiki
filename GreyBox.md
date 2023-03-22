@@ -18,9 +18,14 @@ This is a top down view of the map. I focused on building the "underground" part
 I tried to use ramps and hallways to switch up the flow of the map and include some verticality. I have a handful of ramps that let players get up to vantage points in the map. I also added hallways to add more variety in combat. The hallways allow for chasing instead of just spraying and praying out in the open.
 ![image](https://user-images.githubusercontent.com/90341230/222011200-5d9b4ef9-120f-40d8-88ad-8226d293b38a.png)
 
+![image](https://user-images.githubusercontent.com/90341230/226988450-46a9f266-3a08-4b8e-9713-dc2ff4762831.png)
+
+
 
 This area shows some of the corridors I've built so far. These tight corridors is what aim for in my "underground" part of my map. 
 ![image](https://user-images.githubusercontent.com/90341230/222011015-191529b6-b349-4b8f-af99-56fdabfbdcaa.png)
+
+![image](https://user-images.githubusercontent.com/90341230/226988268-57258e4a-c934-49bb-bab1-ac724d6e79a3.png)
 
 
 
